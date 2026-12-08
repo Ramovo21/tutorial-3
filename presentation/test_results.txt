@@ -1,0 +1,20 @@
+test_failed_payment_then_successful_retry (test_app.AppTests.test_failed_payment_then_successful_retry) ... ok
+test_home_renders_course_names (test_app.AppTests.test_home_renders_course_names) ... ok
+test_invalid_input_does_not_create_registration (test_app.AppTests.test_invalid_input_does_not_create_registration) ... ok
+test_user_input_is_html_escaped (test_app.AppTests.test_user_input_is_html_escaped) ... ok
+test_charge_then_save_then_notifications (test_services.EnrollmentTests.test_charge_then_save_then_notifications) ... ok
+test_existing_database_is_migrated_without_losing_rows (test_services.EnrollmentTests.test_existing_database_is_migrated_without_losing_rows) ... ok
+test_failure_notifies_student_without_saving (test_services.EnrollmentTests.test_failure_notifies_student_without_saving) ... ok
+test_sql_parameters_preserve_untrusted_names_as_data (test_services.EnrollmentTests.test_sql_parameters_preserve_untrusted_names_as_data) ... ok
+test_storage_failure_does_not_send_success_notifications (test_services.EnrollmentTests.test_storage_failure_does_not_send_success_notifications) ... ok
+test_success_initializes_progress_and_notifies_both_people (test_services.EnrollmentTests.test_success_initializes_progress_and_notifies_both_people) ... ok
+test_both_passes_preserve_original_behavior (test_tutorial.CleanCodeTests.test_both_passes_preserve_original_behavior) ... ok
+test_deadline_boundary_and_flag_do_not_include_inactive_records (test_tutorial.CleanCodeTests.test_deadline_boundary_and_flag_do_not_include_inactive_records) ... ok
+test_create_and_notify_through_injected_interfaces (test_tutorial.TaskServiceTests.test_create_and_notify_through_injected_interfaces) ... ok
+test_invalid_title_has_no_side_effects (test_tutorial.TaskServiceTests.test_invalid_title_has_no_side_effects) ... ok
+test_return_user_tasks_when_requested (test_tutorial.TaskServiceTests.test_return_user_tasks_when_requested) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.174s
+
+OK

@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="vi">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mini LMS</title>
+<style>body{font:16px system-ui;background:#edf2f7;color:#172b44;margin:0}header{background:#142b49;color:white;padding:24px 8%}main{max-width:950px;margin:32px auto;padding:16px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}section,article{background:white;padding:22px;border-radius:12px;margin-bottom:16px}input,select,button{padding:12px;margin:8px 0;width:100%;box-sizing:border-box;border:1px solid #b7c6d6;border-radius:7px}button{background:#146c80;color:white;cursor:pointer}small{color:#52718c}table{width:100%;text-align:left}td,th{padding:10px;border-bottom:1px solid #ddd}.message{background:#e4edf8;padding:16px;border-radius:8px}</style>
+<header>
+<small style="color:#9edce4">TUTORIAL 3 / CASE STUDY</small>
+<h1>Mini Learning Management System</h1>Thanh toán và thông báo được giả lập cho buổi thực hành.</header>
+<main>
+<h2>Danh sách khóa học</h2>
+<div class="grid">
+{% for id,title in courses.items() %}<article>
+<small>COURSE 0{{id}}</small>
+<h3>{{title[0]}}</h3>100.000 VND · Demo</article>{% endfor %}
+</div>
+<section>
+<h2>Đăng ký khóa học</h2>
+<form method="post">
+<label>Tên sinh viên<input name="name" required maxlength="100" value="Sinh viên demo">
+</label>
+<label>Khóa học<select name="course">
+{% for id,title in courses.items() %}<option value="{{id}}">{{title[0]}}</option>{% endfor %}
+</select>
+</label>
+<label>Kịch bản thanh toán<select name="payment">
+<option value="fail">Thất bại</option>
+<option value="success">Thành công</option>
+</select>
+</label>
+<button>Đăng ký và thanh toán giả lập</button>
+</form>{% if message %}<p class="message" role="status">{{message}}</p>{% endif %}{% if notifications %}<h3>Thông báo giả lập của lượt này</h3>
+<ul>
+{% for recipient,text in notifications %}<li>
+<strong>{{recipient}}</strong>: {{text}}</li>{% endfor %}
+</ul>{% endif %}</section>
+<section>
+<h2>Lịch sử đăng ký thành công</h2>
+<table>
+<tr>
+<th>Sinh viên</th>
+<th>Khóa học</th>
+<th>Trạng thái</th>
+<th>Tiến độ</th>
+</tr>
+{% for name,course,progress in rows %}<tr>
+<td>{{name}}</td>
+<td>{{course}}</td>
+<td>Đã đăng ký</td>
+<td>{{progress|int}}%</td>
+</tr>{% endfor %}
+</table>
+</section>
+</main>
+</html>

@@ -1,0 +1,26 @@
+# Python environments and generated caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local data, configuration and server logs
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+.env
+.env.*
+!.env.example
+mini_lms/runtime/
+*.log
+
+# Editor / agent runtime files
+.github/modernize/.runtime/
+.codex/
+.agents/
+.aws/
+
+# Reproducible presentation previews and distribution bundle
+presentation/previews/
+presentation/*.zip
